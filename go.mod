@@ -1,0 +1,3 @@
+module interviewRun/slices
+
+go 1.25.5
